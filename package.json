@@ -1,0 +1,13 @@
+{
+  "name": "figma-to-htmlcss",
+  "version": "1.0.0",
+  "description": "Figma to HTML/CSS conversion",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
